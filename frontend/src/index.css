@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small visual styles */
+html,body,#root { height:100%; }
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* background tint and safe area */
+.bg-fixed { background-attachment: fixed; }
+
+/* global container card */
+.app-card {
+  @apply bg-white/90 shadow-md rounded-lg p-6;
+}
+
+
+body {
+  background-image: url("./assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+
+.page-wrapper {
+  backdrop-filter: blur(3px);
+  background-color: rgba(255, 255, 255, 0.65);
+  min-height: 100vh;
+}
+
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    rgba(250, 250, 250, 0.85),
+    rgba(250, 250, 250, 0.85)
+  );
+  pointer-events: none;
+  z-index: -1;
+}
